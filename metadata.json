@@ -1,0 +1,6 @@
+{
+  "name": "NEUROADAPT",
+  "description": "AI-assisted longitudinal brain network analysis workstation for tracing brain rewiring, graph topology, GNN analysis, and potential compensatory pathways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
